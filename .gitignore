@@ -1,0 +1,5 @@
+# Eclipse build output. Eclipse rebuilds these files automatically.
+bin/
+
+# Repository files created when the tracker or the tests run.
+*.ser
