@@ -1,7 +1,6 @@
 package implementations;
 
 import java.io.Serializable;
-import appDomain.ErrorRecord;
 
 /**
 
@@ -56,9 +55,6 @@ public class BSTreeNode implements Serializable
     private BSTreeNode left;
 
     private BSTreeNode right;
-
-    /** The error record for this node's error code (file names and line numbers). */
-    private ErrorRecord record;
 
     /**
 
@@ -130,24 +126,4 @@ public class BSTreeNode implements Serializable
 
     }
 
-
-    /**
-     * Returns the error record attached to this node.
-     *
-     * @return the record, or {@code null} if none has been attached
-     */
-    public ErrorRecord getRecord()
-    {
-        return record;
-    }
-
-    /**
-     * Attaches an error record to this node.
-     *
-     * @param record  the record to attach
-     */
-    public void setRecord(ErrorRecord record)
-    {
-        this.record = record;
-    }
 }
